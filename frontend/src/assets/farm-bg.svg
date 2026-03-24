@@ -1,0 +1,39 @@
+<svg width="1600" height="1200" viewBox="0 0 1600 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="800" y1="0" x2="800" y2="540" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D9F2DA"/>
+      <stop offset="1" stop-color="#F4F7C6"/>
+    </linearGradient>
+    <linearGradient id="hillA" x1="0" y1="450" x2="1600" y2="820" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8BCB83"/>
+      <stop offset="1" stop-color="#448B45"/>
+    </linearGradient>
+    <linearGradient id="hillB" x1="200" y1="520" x2="1480" y2="980" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C3E57D"/>
+      <stop offset="1" stop-color="#2F7D32"/>
+    </linearGradient>
+    <linearGradient id="field" x1="240" y1="640" x2="1360" y2="1080" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A8D26A"/>
+      <stop offset="1" stop-color="#1D6C31"/>
+    </linearGradient>
+    <filter id="soft" x="-40" y="-40" width="1680" height="1280" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="1200" fill="url(#sky)"/>
+  <circle cx="1190" cy="196" r="90" fill="#FFF2B0"/>
+  <path d="M0 470C141 385 313 382 482 438C636 489 771 505 936 466C1166 412 1342 396 1600 507V1200H0V470Z" fill="url(#hillA)"/>
+  <path d="M0 628C187 497 406 476 640 584C818 665 1011 678 1200 615C1361 561 1481 552 1600 609V1200H0V628Z" fill="url(#hillB)"/>
+  <g filter="url(#soft)" opacity="0.88">
+    <path d="M93 1180C234 910 343 760 471 671C545 620 655 599 767 633C942 686 1061 660 1177 598C1283 540 1401 516 1508 547L1600 1200L93 1180Z" fill="url(#field)"/>
+    <path d="M-14 1158C164 962 350 854 562 808C738 769 881 782 1044 852C1197 917 1360 955 1600 945V1200H0L-14 1158Z" fill="#2E7D32" fill-opacity="0.45"/>
+    <path d="M130 1109C328 906 487 799 618 771C725 748 800 756 909 803C1026 854 1145 893 1283 885C1383 880 1485 851 1600 814" stroke="#D7F2A4" stroke-width="16" stroke-linecap="round"/>
+    <path d="M31 1037C207 903 346 836 474 825C583 817 684 846 806 918C965 1012 1104 1053 1243 1042C1362 1033 1484 981 1600 886" stroke="#D2E98B" stroke-width="12" stroke-linecap="round"/>
+    <path d="M106 972C261 866 423 807 592 792C712 781 839 809 978 876C1084 927 1178 952 1267 948C1389 942 1497 898 1600 817" stroke="#F0C778" stroke-opacity="0.6" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <g opacity="0.2">
+    <circle cx="278" cy="314" r="98" fill="#FFFFFF"/>
+    <circle cx="396" cy="330" r="76" fill="#FFFFFF"/>
+    <circle cx="523" cy="300" r="70" fill="#FFFFFF"/>
+  </g>
+</svg>
