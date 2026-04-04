@@ -1,0 +1,6 @@
+fruit_type,temp_c,humidity_pct,storage_method,current_stage
+banana,25,90,room_temp,0
+apple,8,60,fridge,0
+mango,28,78,room_temp,0
+pear,20,58,controlled,1
+papaya,30,84,room_temp,0

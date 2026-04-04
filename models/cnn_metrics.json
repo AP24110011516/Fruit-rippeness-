@@ -1,0 +1,7 @@
+{
+  "validation_accuracy": 0.9364,
+  "validation_loss": 0.1411,
+  "best_val_accuracy": 0.9397,
+  "trained_at": "2026-03-17T16:33:56.460996",
+  "transfer_learning": true
+}
